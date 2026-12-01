@@ -59,7 +59,7 @@ public class GrapplingHook : MonoBehaviour
 
     [Header("Hang limit")]
     [Tooltip("Seconds the player can stay hooked before the rope gives out.")]
-    [SerializeField] private float hangLimit = 5f;
+    [SerializeField] private float hangLimit = 4f;
 
     [Tooltip("Seconds before the limit when the rope starts turning red and blinking as a warning.")]
     [SerializeField] private float hangWarningTime = 1.5f;

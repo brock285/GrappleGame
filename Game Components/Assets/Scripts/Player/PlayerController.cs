@@ -50,7 +50,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float jumpCutMultiplier = 0.5f;
 
     [Tooltip("Seconds without control after a hazard hit, so the knockback carries the player back.")]
-    [SerializeField] private float hitStunTime = 0.4f;
+    [SerializeField] private float hitStunTime = 0.8f;
 
     [Header("Ground check")]
     // A small circle at the player's feet. If it overlaps the ground layer, the player is grounded.

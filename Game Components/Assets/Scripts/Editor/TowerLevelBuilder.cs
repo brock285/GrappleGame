@@ -86,6 +86,9 @@ public static class TowerLevelBuilder
 
         LevelKit.Spikes("Floor Spikes", new Vector2(7f, -2.25f), 3f, g);
 
+        LevelKit.Ice("Ice New", new Vector2(-6f, 0f), new Vector2(4f, 0.5f), g);
+        LevelKit.Ground("Ledge X", new Vector2(1f, 2f), new Vector2(3f, 1f), g);
+        LevelKit.GrapplePoint("Test Grapple", new Vector2(0f, 2f), new Vector2(2f, 1f), g);
         LevelKit.GrapplePoint("Grapple 1", new Vector2(0f, 8f), new Vector2(3f, 1f), g);
         LevelKit.Ground("Ledge 1L", new Vector2(-7f, 5f), new Vector2(5f, 0.5f), g);
         LevelKit.Ground("Ledge 1R", new Vector2(7f, 7f), new Vector2(5f, 0.5f), g);
@@ -128,6 +131,7 @@ public static class TowerLevelBuilder
         LevelKit.GrapplePoint("Grapple 11", new Vector2(6f, 64f), new Vector2(1.5f, 1f), g);
         LevelKit.Ice("Ice 2", new Vector2(4f, 61f), new Vector2(4f, 0.5f), g);
         LevelKit.Spikes("Ice 2 Spikes", new Vector2(2.5f, 61.5f), 1f, g);
+        LevelKit.Spikes("Spikes X", new Vector2(1f, 63f), 1f, g);
         LevelKit.GrapplePoint("Grapple 12", new Vector2(-3f, 68f), new Vector2(1.5f, 1f), g);
         LevelKit.Ground("Rest Ledge", new Vector2(-7f, 65f), new Vector2(4f, 0.5f), g, Section3Color);
 
